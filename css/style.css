@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper {
+    width: 100%;
+}
+
+html {
+    background: url(../img/background2.jpg);
+    background-size:cover;
+}
+.container {
+    position: relative;
+    max-width: 1800px;
+    margin: 100px auto;
+}
+/* ---------------------- header ----------------------- */
+.header-menu_wrapper{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    min-height: 90px;
+    align-items: center;
+}
+.header-menu {
+    min-height: 70px;
+    background: rgba(red, rgb(5, 170, 5), blue, alpha);
+    min-height: 70px;
+    position: fixed;
+    width: 100%;
+    top:0;
+    z-index: 100;
+    backdrop-filter: blur(3px);
+}
+
+
+.main-menu {
+    font-family: "Unbounded", sans-serif;
+}
+
+.main-menu_list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 90px;
+    list-style: none;
+}
+
+.menu_link {
+    text-decoration: none;
+    color: azure;
+    font-size: larger;
+}
+.menu_link:hover {
+    color: rgb(69, 79, 88);
+}
+/* ---------------------- form ----------------------- */
+.form_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;      
+    align-items: center;
+    backdrop-filter: blur(5px) brightness(94%);
+    width: 400px;
+    height: 420px;
+    border-radius: 30px;
+    margin: auto auto;
+}
+.form_items {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form_title {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 500;
+    font-style: normal;
+    color: azure;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.form_item {
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+    margin: 2px;
+    min-width: 190px;
+    min-height: 40px;
+    font-family: "Unbounded", sans-serif;
+}
+
+.form_button {
+    background: lightslategray;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+    min-width: 90px;
+    color: azure;
+    font-family: "Unbounded", sans-serif;
+}
+
+.form_button:hover {
+    background: rgb(69, 79, 88);
+}
+/* ---------------------- footer ----------------------- */
+/* .footer {
+    position: fixed; 
+    bottom: 0; 
+    left: 0; 
+    right: 0; 
+    height: 50px;
+} */
